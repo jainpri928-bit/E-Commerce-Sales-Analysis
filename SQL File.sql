@@ -7,8 +7,8 @@
 -- =====
 -- ==================================
 
-CREATE DATABASE ecommerse_analysis;
-USE ecommerse_analysis;
+CREATE DATABASE ecommerce_analysis;
+USE ecommerce_analysis;
 
 -- TABLE CREATION AND DATA INSERTION 
 
@@ -22,7 +22,7 @@ INSERT INTO customers
 (customer_id,name,city,registration_date)
 VALUES
 (101,"Aarav", "Pune", "2025-01-15"),
-(102, "Priya","Mmbai","2025-02-20"),
+(102, "Priya","Mumbai","2025-02-20"),
 (103, "Rohan","Nashik","2025-03-10"),
 (104,"Sneha", "Jalgaon", "2025-04-05"),
 (105,"Aditya", "Pune", "2025-05-18");
@@ -38,10 +38,10 @@ INSERT INTO product
 (product_id,name,product_price,category)
 VALUES
 (201,"Laptop",55000,"Electronics"),
-(202,"Smartphone",25000,"Elecronics"),
+(202,"Smartphone",25000,"Electronics"),
 (203,"HeadPhones",2000,"Accessories"),
 (204,"Office chair", 7500,"furniture"),
-(205, " Keyboard", 1500, "Accessories");
+(205, "Keyboard", 1500, "Accessories");
 SELECT*FROM product;
 
 CREATE TABLE orders (
@@ -150,12 +150,6 @@ FROM order_items oi
 JOIN product p
 ON oi.product_id = p.product_id
 GROUP BY p.category;
-
--- DATA CORRECTION:Fix the spelling of the Electronics category.
-
-UPDATE product
-SET category = "Electronics"
-WHERE product_id = 202;
 
 -- Q6. Count the total number of orders placed by each customer.
 
