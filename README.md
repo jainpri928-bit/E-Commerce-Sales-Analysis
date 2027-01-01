@@ -23,6 +23,10 @@ The project consists of four main tables:
 - product → order_items (product_id)
 
 
+### Entity Relationship Diagram
+![E-Commerce Database ER Diagram](ER_Diagram.svg)
+
+
 ## SQL Concepts Used
 
 - Basic SQL commands: SELECT, WHERE, ORDER BY
